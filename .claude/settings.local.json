@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys; print\\('python', sys.version_info[:2]\\); import importlib.util as u; print\\('playwright',bool\\(u.find_spec\\('playwright'\\)\\)\\); print\\('PIL',bool\\(u.find_spec\\('PIL'\\)\\)\\)\")",
+      "Bash(claude mcp *)",
+      "Bash(echo $JSON *)",
+      "Bash(echo \"exists: $?\")"
+    ]
+  }
+}
